@@ -1,0 +1,56 @@
+{
+  "name": "fakexy-to-json",
+  "version": "1.0.0",
+  "description": "Fetch and parse fakexy.com data to JSON. Fake addresses, profiles, credit cards by country.",
+  "keywords": [
+    "fakexy",
+    "fake-address",
+    "fake-address-generator",
+    "fake-data",
+    "fake-names",
+    "fake-creditcard",
+    "faker",
+    "mock",
+    "mocked"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MaxioN03/fakexy-to-json.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "homepage": "https://github.com/MaxioN03/fakexy-to-json#readme",
+  "bugs": {
+    "url": "https://github.com/MaxioN03/fakexy-to-json/issues"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

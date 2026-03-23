@@ -1,0 +1,11 @@
+src/
+*.test.ts
+*.spec.ts
+tsconfig.json
+tsup.config.ts
+.git/
+.gitignore
+.DS_Store
+*.log
+.env
+.env.*
