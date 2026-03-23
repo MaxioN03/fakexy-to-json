@@ -15,7 +15,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/MaxioN03/fakexy-to-json.git"
+    "url": "git+https://github.com/MaxioN03/fakexy-to-json.git"
   },
   "license": "MIT",
   "author": "",
@@ -40,7 +40,8 @@
   ],
   "scripts": {
     "build": "tsup",
-    "dev": "tsup --watch"
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
   },
   "dependencies": {
     "cheerio": "^1.2.0"
